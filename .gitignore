@@ -1,0 +1,27 @@
+# What macOS leaves behind
+.DS_Store
+._*
+__MACOSX/
+.AppleDouble
+.LSOverride
+.AppleDB
+.AppleDesktop
+.apdisk
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+Network Trash Folder
+Temporary Items
+Icon[]
+
+# Passwords and keys
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
